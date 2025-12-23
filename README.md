@@ -1,7 +1,5 @@
 # Hi 👋 I'm Leyuza
-
-🎓 Computer Engineering Student  
-🤖 Machine Learning & Data Science Enthusiast  
+I am a Computer Engineering student passionate about building practical Machine Learning and Deep Learning projects.
 
 ## 🔧 Skills
 - Python, SQL
